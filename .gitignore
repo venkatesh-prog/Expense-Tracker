@@ -1,0 +1,22 @@
+# React
+my-react-app/node_modules/
+my-react-app/dist/
+my-react-app/build/
+
+# Spring Boot
+demo/build/
+demo/target/
+demo/.gradle/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
